@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    :root{
+      --bg-color:aliceblue;
+      --tex-color: #333;
+    }
+    .body{
+      /*변수값을 이용해서 값을 지정*/
+      background-color: var(--bg-color);
+      color: var(--tex-color);
+    }
+
+    [data-theme="dark"]{
+      /*background-color: black;
+      color: aliceblue;*/
+      --bg-color:#333;
+      --text-color:aliceblue;
+    }
+    #title{}
+    /* 시작하는^=  끝나는$= 포함하는*/
+    [id^=t]{
+      border: 1px solid yellow;
+    }
+    
+  </style>
+</head>
+<!--속성값을 dark로 지정하면속성선택지에 의해 스타일이 변경-->
+<body data-theme="dark">
+ <h1 id="title">다크모드  규현</h1>
+ <h1 id="tttt">다크모드  규현</h1>
+ 글자색과 배경색을 변수로 지정 하며 다크모드를 구현 할수 있다
+  data-theme 속성의 값이 dark인 경우 배경색을 이렇게 어둡게 하고 글자색을밝게 지정
+
+</body>
+</html>
