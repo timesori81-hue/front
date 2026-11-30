@@ -1,166 +1,158 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>basic.css 종합 실습</title>
-    <!-- basic.css 연결 (폴더 위치에 맞게 경로 확인) -->
-    <link rel="stylesheet" href="css/basic.css" />
-    <style>
-      .body{
-        background-color: vae(--light);
-        color: var(--dark);
-      }
-      .card-box{
-        background-color: var(--whute);
-        border: 1px silver var(--gray-light);
-        border-radius: 12px;
-        padding: 24px;
-      }
-      .btn-nayy{
-        background-color: var(--navy);
-        color: var(--white);
-        padding: 8px 16px;
-        border-radius: 6px;
-        font-size: 14px;
-      }
-      .form-control{
-        background-color: var(--white);
-        bottom: 1px solid var(--gray-light);
-        border-radius: 6px;
-        padding: 8px 12px;
-        font-size: 14px;
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEV ACADEMY 관리자 모드</title>
+  <!-- 현재 css 폴더 안의 또 다른 css 폴더에 있는 basic.css 연결 -->
+  <link rel="stylesheet" href="css/basic.css">
+  <style>
+    body {
+      background-color: var(--light);
+      color: var(--dark);
+    }
+    .card-box {
+      background-color: var(--white);
+      border: 1px solid var(--gray-light);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .btn-navy {
+      background-color: var(--navy);
+      color: var(--white);
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .form-control {
+      background-color: var(--white);
+      border: 1px solid var(--gray-light);
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: center;
+    }
+    thead {
+      background-color: var(--dark);
+      color: var(--white);
+    }
+    th, td {
+      padding: 14px 12px;
+      border-bottom: 1px solid var(--gray-light);
+    }
+    .badge {
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    .badge-attend { background-color: #e6f7ed; color: var(--success); }
+    .badge-absent { background-color: #fdecea; color: var(--danger); }
+    .badge-sick   { background-color: #fff8e6; color: #b7791f; }
+  </style>
+</head>
+<body>
 
-      }
-      .tadle{
-        width: 100%;
-        border-collapse: collapse;
-        text-align: center;
-      }
-      .td.th{
-        padding: 14px 12px;
-        border-bottom: 1px solid var(--gray-light);
-
-      }
-      .badge{
-        padding: 4px 10px;
-        border-radius: 20px;
-        font-size: 13px;
-        font-weight: bold;
-      }
-
-    </style>
-
-
-
-  </head>
-  <body>
-    <!-- 1. 상단 네비게이션 헤더 -->
-    <header style="background-color: var(--white);border-bottom:1px soli var(--gray-ligl)" >
-      <div class="max-w-lg" m-center d->
-        <span>DEV ACADEMY</span>
-        <span>관리자 모드</span>
+  <!-- 1. 상단 네비게이션 바 -->
+  <header style="background-color: var(--white); border-bottom: 1px solid var(--gray-light);">
+    <div class="max-w-lg m-center d-flex justify-between items-center h-50px" style="padding: 0 20px;">
+      <strong style="font-size: 18px;">DEV ACADEMY 관리자 모드</strong>
+      <div class="d-flex items-center gap-3">
+        <span style="color: var(--gray); font-size: 14px;">오미선 강사님</span>
+        <button type="button" class="btn-navy">로그아웃</button>
       </div>
-      <div>
-        <span>오미선 강사님</span>
-        <button type="button">로그아웃</button>
+    </div>
+  </header>
+
+  <!-- 2. 메인 대시보드 영역 -->
+  <main class="max-w-lg m-center" style="padding: 32px 20px;">
+    
+    <!-- 타이틀 -->
+    <div class="mb-5">
+      <h1 style="font-size: 28px; margin-bottom: 4px;">수강생 출결 및 현황</h1>
+      <p style="color: var(--gray); font-size: 14px;">basic.css 유틸리티 클래스만으로 구성한 대시보드입니다.</p>
+    </div>
+
+    <!-- 상단 요약 카드 3개 (가로 3열 배치) -->
+    <section class="d-grid grid-cols-3 gap-4 mb-5">
+      <div class="card-box">
+        <p style="color: var(--gray); font-size: 14px;" class="mb-2">전체 수강생</p>
+        <strong style="font-size: 28px;">28명</strong>
       </div>
-    </header>
-
-    <!-- 2. 메인 컨테이너 -->
-    <main>
-      <!-- 섹션 타이틀 -->
-      <div>
-        <h1>수강생 출결 및 현황</h1>
-        <p>
-          basic.css 유틸리티 클래스만으로 구성한 대시보드입니다.
-        </p>
+      <div class="card-box">
+        <p style="color: var(--gray); font-size: 14px;" class="mb-2">금일 출석</p>
+        <strong style="font-size: 28px; color: var(--success);">26명</strong>
       </div>
+      <div class="card-box">
+        <p style="color: var(--gray); font-size: 14px;" class="mb-2">결석 / 지각</p>
+        <strong style="font-size: 28px; color: var(--danger);">2명</strong>
+      </div>
+    </section>
 
-      <!-- 3. 요약 카드 (3열 Grid) -->
-      <section>
-        <div>
-          <p>전체 수강생</p>
-          <p>28명</p>
+    <!-- 검색 및 신규 등록 바 -->
+    <section class="card-box mb-5">
+      <h2 style="font-size: 18px;" class="mb-3">수강생 검색 및 빠른 등록</h2>
+      <div class="d-flex justify-between items-center flex-wrap gap-3">
+        <div class="d-flex gap-2">
+          <select class="form-control">
+            <option>전체 과정</option>
+            <option>프론트엔드 기초</option>
+            <option>Java 풀스택</option>
+          </select>
+          <input type="text" class="form-control" placeholder="이름을 입력하세요">
+          <button type="button" class="btn-navy">조회</button>
         </div>
-        <div>
-          <p>금일 출석</p>
-          <p>26명</p>
-        </div>
-        <div>
-          <p>결석 / 지각</p>
-          <p>2명</p>
-        </div>
-      </section>
+        <button type="button" class="btn-navy">+ 신규 등록</button>
+      </div>
+    </section>
 
-      <!-- 4. 검색 및 신규 등록 폼 -->
-      <section>
-        <h2>수강생 검색 및 빠른 등록</h2>
-        <form>
-          <div>
-            <select name="course">
-              <option value="">전체 과정</option>
-              <option value="frontend">프론트엔드 기초</option>
-              <option value="java">Java 풀스택</option>
-            </select>
-            <input
-              type="text"
-              placeholder="이름을 입력하세요"
-            />
-            <button type="submit">조회</button>
-          </div>
-          <button type="button">+ 신규 등록</button>
-        </form>
-      </section>
+    <!-- 수강생 목록 테이블 -->
+    <section class="card-box">
+      <div class="d-flex justify-between items-center mb-3">
+        <h2 style="font-size: 18px;">수강생 목록</h2>
+        <span style="color: var(--gray); font-size: 13px;">최근 업데이트: 오늘</span>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>번호</th>
+            <th>이름</th>
+            <th>수강 과정</th>
+            <th>출결 상태</th>
+            <th>비고</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td><strong>김민준</strong></td>
+            <td>프론트엔드 기초</td>
+            <td><span class="badge badge-attend">출석</span></td>
+            <td><button type="button" style="color: var(--primary);">상세보기</button></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><strong>이서연</strong></td>
+            <td>Java 풀스택</td>
+            <td><span class="badge badge-absent">결석</span></td>
+            <td><button type="button" style="color: var(--primary);">상세보기</button></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><strong>박지훈</strong></td>
+            <td>프론트엔드 기초</td>
+            <td><span class="badge badge-sick">병가</span></td>
+            <td><button type="button" style="color: var(--primary);">상세보기</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
 
-      <!-- 5. 수강생 목록 테이블 -->
-      <section>
-        <div>
-          <h2>수강생 목록</h2>
-          <span>최근 업데이트: 오늘</span>
-        </div>
+  </main>
 
-        <table>
-          <thead>
-            <tr>
-              <th>번호</th>
-              <th>이름</th>
-              <th>수강 과정</th>
-              <th>출결 상태</th>
-              <th>비고</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>1</td>
-              <td>김민준</td>
-              <td>프론트엔드 기초</td>
-              <td><span>출석</span></td>
-              <td>
-                <span>상세보기</span>
-              </td>
-            </tr>
-            <tr>
-              <td>2</td>
-              <td>이서연</td>
-              <td>Java 풀스택</td>
-              <td><span>결석</span></td>
-              <td>
-                <span>상세보기</span>
-              </td>
-            </tr>
-            <tr>
-              <td>3</td>
-              <td>박지훈</td>
-              <td>프론트엔드 기초</td>
-              <td><span>병가</span></td>
-              <td>
-                <span>상세보기</span>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
-    </main>
-  </body>
+</body>
 </html>
