@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>여가 시간 즐기기</title>
+    <style>
+      /*a 태그의 기본 브라우저 스타일을 초기화*/
+      *.{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      
+      #opt1 {
+        width: 1200px;
+        
+      
+        margin: 0;
+      }
+
+      h3 {
+        font-size: 32px;
+        color: #333;
+        margin-bottom: 15px;
+      }
+
+      .desc {
+        color: #999;
+        font-size: 15px;
+        margin-bottom: 40px;
+      }
+
+      
+      .container {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+       
+      }
+
+      
+      #box1, #box2, #box3, #box4 {
+        flex: 1;
+        border: 1px solid #ddd;
+        border-radius: 15px;
+        padding: 30px 20px;
+      }
+
+     /*하위 요소를 선택하는 방법
+      >: 나의 자식을 포함한 손자 손녀중에서
+      공백:하위 요소를선택 하는 방법*/
+      .container img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin: 0 auto 20px auto;
+      }
+
+      .container h2 {
+        font-size: 18px;
+        margin-bottom: 12px;
+        color: #222;
+      }
+
+      .container p {
+        font-size: 14px;
+        color: #666;
+        line-height: 1.5;
+      }
+
+      .container  h1{
+        font-size: 2rem;
+
+      }
+      .opt1{
+        bottom: 1px solid #ccc;
+        
+        text-align: center;
+        width: 250px;
+        
+      }
+    </style>
+  </head>
+  <body>
+    <div id="opt1">
+      <h3>여가 시간 즐기기</h3>
+      <p class="desc">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Non, in!
+        <br> <span>test</span>
+        
+        
+      </p>
+
+      
+      <div class="container">
+        <div id="box1">
+          <img src="/img/img/tr-1.png" alt="도심 투어" />
+          <h2>도심 투어</h2>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div id="box2">
+          <img src="/img/img/tr-2.png" alt="바다 즐기기" />
+          <h2>바다 즐기기</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div id="box3">
+          <img src="/img/img/tr-3.png" alt="등산 도전하기" />
+          <h2>등산 도전하기</h2>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div id="box4">
+          <img src="/img/img/tr-4.png" alt="관광지 투어" />
+          <h2>관광지 투어</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

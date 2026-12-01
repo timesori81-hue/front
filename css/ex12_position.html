@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .img {
+        float: left;
+      }
+      .box {
+        width: 100px;
+        height: 100px;
+        background-color: beige;
+        overflow: hidden;
+        border: 1px solid black;
+      }
+      .box1 {
+        position: fixed;
+        top: 100px;
+        right: 100px;
+        background-color: red;
+      }
+      .box2 {
+        /*기준 상자*/
+        position: relative;
+        top: 100px;
+        width: 500px;
+      }
+      #box2 img {
+        width: 100%;
+      }
+      .box2 p {
+        /*position속성이 기본값은 staic이다
+        순서대로 위치를 정한다
+
+        absolute-기준사아자로부터 위치를정한다
+        relative- 자기 위치를기준으로 자를 잡는다
+
+        fiexed- botd를 기준으로 고정된 위치를 잡는다
+        */
+        /*싱위요소 줄  relative 요소가 있으면그 상자를 기준으로 없으면 body를 기준으로 위치를 잡는다*/
+        position: absolute;
+        bottom: 100px;
+        /*background-color: black;*/
+        font-weight: 800;
+        color: #eee;
+        text-align: center;
+        width: 100%;
+        font-size: 2rem;
+        background-color: #ccc;
+      }
+      .container{
+        bottom: 3px dotted red;
+        height: 100px;
+        width: 700px;
+        display: flex;
+      }
+      .position{
+        width: 50px;
+        height: 50px;
+        background-color: aqua;
+        bottom: solid  black;
+      }
+      .id1{
+        position: absolute;
+        /*양수: 아래쪽으로 오른쪽으로
+        음수: 위쪽으로 왼쪽으로
+        top:-10px
+        left:0px*/
+
+        right: -10px;
+        border: 100px;
+        z-index: 999;
+      }
+      #id2{
+        /*기준 박스로 사용 가능*/
+        position: relative;
+        top: 10px;
+        left: 10px;
+      }
+      #id3{
+        padding: absolute;
+        top: 10px;
+      }
+      #id4{
+        position: fixed;
+        top: 0px;
+        right: 0px;
+        
+
+      }
+
+
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="position"id= "id1">1</div>
+       <div class="position" id="id2"></div>
+       2
+       <div class="position" id="id3">3</div>
+       <div class="position"id="id4">4</div>
+
+      
+
+
+
+
+    </div>
+
+
+    <hr>
+    <h2>타이틀</h2>
+
+    <div id="box2">
+      <img src="/img/img/bear.jpg" alt="" />
+      <p>최고의 곰돌이</p>
+    </div>
+
+    <hr />
+
+    <dvi class="box" id="box1">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem fuga saepe
+      molestiae! Nulla eum illo dolor iste sequi quasi ad ducimus voluptatem
+      tempora incidunt. Voluptatibus, esse vero! Illum, totam cumque!
+    </dvi>
+    <dvi class="box">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Inventore
+      ducimus perspiciatis vitae obcaecati quos alias eligendi pariatur vel sint
+      quia nulla doloremque natus quasi, voluptatem nam aut corrupti minus
+      totam.
+    </dvi>
+    <dvi class="box">
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fuga in maiores
+      sit expedita officiis magni quos distinctio repudiandae nulla eum
+      recusandae qui voluptatum aperiam eos cumque ipsam maxime, nisi
+      consectetur?
+    </dvi>
+    <dvi class="box">
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero, culpa
+      corrupti vel magnam voluptas quasi quas, incidunt, perspiciatis dolores
+      architecto obcaecati nesciunt corporis vero quos! Nobis maxime sed
+      accusantium culpa.
+    </dvi>
+
+    <hr />
+    <img src="/img/img/bear.jpg" alt="" class="img" />
+    <!--더미 문자열 생성하기-->
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. In libero accusamus
+    labore fuga veniam suscipit nam ipsam, esse quidem ducimus autem rerum natus
+    quas quibusdam distinctio velit! Deleniti, porro aperiam. Nisi odit debitis
+    dolorem nam rem ipsum sint? Alias omnis dolor debitis eum? Fuga esse amet
+    unde quae. Quia in delectus dignissimos voluptates dolore mollitia odit?
+    Maxime ipsum incidunt dicta! Saepe fugiat ducimus eligendi maiores hic,
+    quisquam enim veritatis rerum veniam deleniti? Neque iusto rem nulla
+    mollitia laudantium? Earum eum voluptas inventore qui omnis nam est possimus
+    corrupti sequi ipsa. Vel eveniet ab consectetur facilis quod minus
+    distinctio autem iusto maiores fuga dicta maxime ipsa similique laborum
+    corrupti quae exercitationem vitae hic, officia quis illum enim quos natus.
+    Minima, officiis. Quasi neque ex minus. Culpa, cum blanditiis dolorum
+    debitis magnam dolore qui esse iusto ducimus repellendus neque molestiae,
+    veniam nemo autem dolor laborum harum nisi illum amet, illo non! Ipsum.
+    Veritatis minima laboriosam, nobis repudiandae officia, aspernatur eius
+    harum explicabo cumque expedita quam iure dicta saepe blanditiis voluptates
+    dolorem ex animi. Excepturi quas libero laborum saepe voluptatum ex nostrum
+    veniam! Dolorum, sapiente. Expedita ad voluptate ipsam tempore voluptatibus
+    laudantium nam non distinctio, placeat nostrum. Iure eius facere, fugit
+    accusamus, reiciendis laudantium incidunt quam ipsam delectus cumque id
+    rerum quibusdam asperiores? Optio labore incidunt odio perferendis nemo
+    consequuntur ipsum commodi eius illum velit modi expedita distinctio
+    voluptatum, maiores neque hic praesentium facere enim accusantium omnis id
+    quod quibusdam? Nostrum, distinctio mollitia. Explicabo quis, tempore
+    tempora id, possimus assumenda nisi inventore unde magni facilis quaerat
+    quos dicta voluptatibus maiores. Beatae deleniti dolorum, commodi natus qui
+    voluptatibus corporis ullam eligendi. Numquam, nobis dicta? Consectetur
+    sapiente repellendus neque atque, officiis voluptas sed velit quasi quas
+    recusandae odio eos architecto voluptatem perspiciatis! Explicabo, ipsa!
+    Ducimus excepturi, unde modi soluta officiis maxime dicta a accusamus sequi?
+    Nam sapiente dolorem, atque necessitatibus cum eos inventore, iure, sit
+    corrupti voluptatem praesentium dicta harum itaque at quis id quod optio
+    molestiae ipsum commodi in facere rerum tempore illum? Quis! Veritatis
+    doloribus omnis quas sed enim ullam explicabo inventore recusandae tenetur
+    ipsa possimus quam veniam, rerum necessitatibus culpa aliquam dignissimos
+    impedit illo? Delectus ipsum saepe asperiores veniam aut quas ullam. Velit
+    esse autem cumque ipsam, modi commodi beatae repellendus. Incidunt delectus
+    voluptates impedit! Iure ut molestias minus a libero voluptatibus hic quos
+    dolorem quas. Sapiente quae consequatur accusamus similique! Quasi.
+    Praesentium harum beatae molestiae dolores natus necessitatibus, magni
+    numquam quod at in assumenda officiis ex, alias, soluta vero eos vel
+    voluptatibus eum minus neque. A ullam ex voluptas impedit repudiandae! Amet
+    dolor at vel deserunt laudantium fuga beatae, possimus perferendis,
+    excepturi fugiat necessitatibus laboriosam! Sint quas autem molestias.
+    Officia asperiores ullam qui voluptatibus libero labore amet quae
+    exercitationem adipisci accusamus? Dolorum explicabo sit, vitae quos ex
+    doloremque voluptates amet. Suscipit eveniet aspernatur dolorem! Provident
+    beatae magnam ad asperiores ratione! Aliquam omnis praesentium rem vitae
+    odio hic mollitia earum tempore odit! Quod, magnam expedita, praesentium
+    accusamus, voluptates tenetur iure temporibus ab nostrum quam tempora eum
+    sapiente ad sint delectus dolores similique laborum animi possimus quasi.
+    Error obcaecati adipisci quaerat dicta reiciendis. Tempora odit omnis, vel
+    magni eius voluptatibus iste reprehenderit. Commodi saepe assumenda debitis
+    exercitationem nostrum ipsa dicta reiciendis vero delectus consectetur rem
+    recusandae beatae aut, voluptate incidunt labore maiores eos. Provident
+    consectetur nihil libero dolores. Ducimus laudantium ipsam aliquam. Totam,
+    pariatur? Iste nisi corrupti laudantium provident modi officiis quisquam,
+    excepturi enim voluptatibus, non aperiam odio reiciendis dolores, quas
+    veniam odit.
+  </body>
+</html>
