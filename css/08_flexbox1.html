@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/css/basic.css" />
+    <style>
+      .container {
+        color: #ccc;
+        background-color: #333;
+        margin-bottom: 10px;
+        border: 1px black;
+        width: 700px;
+        /*플렉스박스 변경*/
+        display: flex;
+        /*주측에 대한 전결*/
+        justify-content: space-evenly;
+      }
+      .box {
+        background-color: aquamarine;
+        color: #722;
+        width: 80px;
+        margin: 5px;
+        text-align: center;
+      }
+      .opt1 {
+        justify-content: safe;
+      }
+      .opt2 {
+        justify-content: end;
+      }
+      .opt3 {
+        justify-content: space-around;
+      }
+      .opt4 {
+        justify-content: space-around;
+      }
+      
+    </style>
+  </head>
+  <body>
+    <pre>
+    (태그이름.플렉스속성의값#아이디속성 값> 자식요소
+    자식 시작태그와 끝태그 사이에 들어가는 요소
+    *갯수 
+    {}시작태그와 끝태그 사이에 들어가는 텍스트
+    $일런번호
+    div.*cccc#iii4)
+    </pre>
+
+    (div.container>(div.box>p{$})3)4 (div.container#opt$>(div.box>p{$})3)4
+    <div class="container" id="opt1">
+      <div class="box">
+        <p>1</p>
+      </div>
+      <div class="box">
+        <p>2</p>
+      </div>
+      <div class="box">
+        <p>3</p>
+      </div>
+    </div>
+    <div class="container" id="opt2">
+      <div class="box">
+        <p>1</p>
+      </div>
+      <div class="box">
+        <p>2</p>
+      </div>
+      <div class="box">
+        <p>3</p>
+      </div>
+    </div>
+    <div class="container" id="opt3">
+      <div class="box">
+        <p>1</p>
+      </div>
+      <div class="box">
+        <p>2</p>
+      </div>
+      <div class="box">
+        <p>3</p>
+      </div>
+    </div>
+
+    <div class="container" id="opt4">
+      <div class="box"><p>1</p></div>
+      <div class="box"><p>2</p></div>
+      <div class="box"><p>3</p></div>
+      <hr />
+      <div class="center" id="opt5">
+        <div class="box">
+          <p>1</p>
+        </div>
+        <div class="box">
+          <p>2</p>
+        </div>
+        <div class="box">
+          <p>3</p>
+        </div>
+        <div class="box">
+          <p>4</p>
+        </div>
+        <div class="box">
+          <p>5</p>
+        </div>
+        <div class="box">
+          <p>6</p>
+        </div>
+        <div class="box">
+          <p>7</p>
+        </div>
+        <div class="box">
+          <p>8</p>
+        </div>
+        <div class="box">
+          <p>9</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

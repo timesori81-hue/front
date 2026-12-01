@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      *{margin: 0px;
+      } 
+      .container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /*디바이스의 크기를 기준으로  100vh,vw*/
+        height: 100vh;
+       
+      }
+      .body{
+        /*배경 이미지*/
+        /*패럴렉스: 텍스트 콘덴츠만 배경위를 지나감*/
+        /*fixed: corver 함께 적용하면  body의 전체높이가  아니라 현재브라우저의 창의 크기 적용
+        fixed: 요소의 위치를 고정*/
+        background: url(/img/bg5.jpg) no-repeat left top fixed;
+        background-size: cover;
+      }
+      
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <input type="button" value="눌러주세요" />
+    </div>
+    <div class="container">
+      두번째 박스
+    </div>
+  </body>
+</html>
