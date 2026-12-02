@@ -1,0 +1,55 @@
+* {
+  margin: 0px;
+  box-sizing: border-box;
+}
+.modal-backdrop {
+  background-color: rgb(47, 51, 50);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  /*모든 방향에 위치를0으로 만듬-화면 가득 채움*
+  모달창에서 화면을 모두 민들때 사용*/
+  inset: 0;
+  position: fixed;
+}
+.modal-box {
+  background-color: #ccc;
+  width: 400px;
+  padding: 20px;
+  border-radius: 20px;
+  /*부모상자를 기준으로 위치를 잡을수 있도록*/
+  position: relative;
+}
+.modal-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+
+  border: none;
+  background-color: #fff;
+  font-size: 1.5rem;
+}
+#loginForm input {
+  width: 100%;
+  border: 1px solid #ccc;
+  height: 10px;
+  margin: 10px 0px;
+  border-radius: 10px;
+  padding-left: 10px;
+  font-size: 1.2rem;
+  clear: #333;
+}
+#loginForm button {
+  width: 100%;
+  border: none;
+  background-color: rgb(36, 36, 106);
+  color: #fff;
+  height: 30px;
+  border-radius: 10px;
+}
+.md-20 {
+  margin-bottom: 20px;
+}
+.show{
+  display: flex;
+}

@@ -1,125 +1,128 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>여가 시간 즐기기</title>
+    <title>여간 시간 즐기기</title>
     <style>
-      /*a 태그의 기본 브라우저 스타일을 초기화*/
-      *.{
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-
-      
-      #opt1 {
-        width: 1200px;
-        
-      
-        margin: 0;
-      }
-
-      h3 {
-        font-size: 32px;
-        color: #333;
-        margin-bottom: 15px;
-      }
-
-      .desc {
-        color: #999;
-        font-size: 15px;
-        margin-bottom: 40px;
-      }
-
-      
-      .container {
-        display: flex;
-        justify-content: space-between;
-        gap: 20px;
-       
-      }
-
-      
-      #box1, #box2, #box3, #box4 {
-        flex: 1;
-        border: 1px solid #ddd;
-        border-radius: 15px;
-        padding: 30px 20px;
-      }
-
-     /*하위 요소를 선택하는 방법
-      >: 나의 자식을 포함한 손자 손녀중에서
-      공백:하위 요소를선택 하는 방법*/
-      .container img {
-        width: 150px;
-        height: 150px;
-        border-radius: 50%;
-        object-fit: cover;
-        margin: 0 auto 20px auto;
-      }
-
-      .container h2 {
-        font-size: 18px;
-        margin-bottom: 12px;
+      /* a태그의 기본 브라우져 스타일을 초기화 */
+      a {
+        text-decoration: none;
         color: #222;
       }
-
-      .container p {
-        font-size: 14px;
-        color: #666;
-        line-height: 1.5;
+      #travel {
+        width: 1200px;
+        border: 1px solid #ccc;
+        padding-bottom: 20px;
+        /* 가운데 정렬 */
+        margin: 0 auto;
       }
-
-      .container  h1{
-        font-size: 2rem;
-
+      .title-text {
+        text-align: center;
       }
-      .opt1{
-        bottom: 1px solid #ccc;
-        
+      /*
+      하위요소를 선택하는 방법
+      공백 : 나의 자식을 포함한 손자 손녀 중에서
+      > : 나의 자식 요소중에서 1단계 하위요소
+
+      */
+      .title-text > h2 {
+        font-size: 2.5em;
+        color: #919191;
+      }
+      .title-text > p {
+        font-size: 2em;
+        color: #ccc;
+      }
+      .travel-list {
+        padding-top: 20px;
+        display: flex;
+        justify-content: space-around;
+        /* gap: 20px; */
+      }
+      .travel-card {
+        border: 1px solid #ccc;
+        border-radius: 20px;
         text-align: center;
         width: 250px;
-        
+        /*box-shadow: 5px 5px 10px 5px#ccc;
+        transition-duration: 0.5s;
+        transition-property:  ;
+        transition-timing-function: ease;*/
+
+        transition:
+          transform 0.7s ease-out,
+          box-shadow 0.5s ease,
+          background-color 0.5s ease;
+
+        /* transition-property: transform;
+        transition-duration: 0.4s;
+        transition-timing-function: ease; */
+      }
+      .travel-card:hover {
+        transform: scale(1.3) translateY(-8px) rotate(360deg);
+        box-shadow: 5px 5px 10px 5px #eee;
+        background-color: bisque;
+      }
+
+      .travel-card img {
+        width: 150px;
+        height: 150px;
+        margin: 15px;
+        border-radius: 50%;
+      }
+      .travel-card p {
+        font-size: 16px;
+      }
+      .title-text > p > span {
+        background-color: red;
+        font-size: 2em;
       }
     </style>
   </head>
   <body>
-    <div id="opt1">
-      <h3>여가 시간 즐기기</h3>
-      <p class="desc">
-        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Non, in!
-        <br> <span>test</span>
-        
-        
-      </p>
-
-      
-      <div class="container">
-        <div id="box1">
-          <img src="/img/img/tr-1.png" alt="도심 투어" />
-          <h2>도심 투어</h2>
-          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <div id="travel">
+      <div class="title-text">
+        <h2>여가 시간 즐기기</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, in!
+          Lorem ipsum dolor sit amet.
+        </p>
+      </div>
+      <div class="travel-list">
+        <div class="travel-card">
+          <a href="#">
+            <img src="/img/img/tr-1.png" />
+            <h3>도심 투어</h3>
+            <p>Lorem ipsum dolor sit. Lorem ipsum dolor sit.</p>
+          </a>
         </div>
-
-        <div id="box2">
-          <img src="/img/img/tr-2.png" alt="바다 즐기기" />
-          <h2>바다 즐기기</h2>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <div class="travel-card">
+          <a href="#">
+            <img src="img/img/tr-2.png" />
+            <h3>바다 즐기기</h3>
+            <p>
+              Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur
+              adipisicing elit.
+            </p>
+          </a>
         </div>
-
-        <div id="box3">
-          <img src="/img/img/tr-3.png" alt="등산 도전하기" />
-          <h2>등산 도전하기</h2>
-          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+        <div class="travel-card">
+          <a href="#">
+            <img src="img/img/tr-3.png" />
+            <h3>등산 도전하기</h3>
+            <p>Lorem ipsum dolor sit amet. Lorem, ipsum dolor.</p>
+          </a>
         </div>
-
-        <div id="box4">
-          <img src="/img/img/tr-4.png" alt="관광지 투어" />
-          <h2>관광지 투어</h2>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <div class="travel-card">
+          <a href="#">
+            <img src="img/img/tr-4.png" />
+            <h3>관광지 투어</h3>
+            <p>Lorem, ipsum dolor. Lorem ipsum dolor sit amet.</p>
+          </a>
         </div>
       </div>
     </div>
   </body>
 </html>
+ex13_실습.html 4KB

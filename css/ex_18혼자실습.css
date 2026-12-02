@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  
+}
+.modal-backdrop {
+ 
+  display: flex;
+  justify-content: baseline;
+  align-items: center;
+  
+  
+  
+}
+.modal-box{
+  box-sizing: 1rem left ;
+  background-color: #333;
+
+  left: 10px;
+  top: 10px;
+  width: 400px;
+
+  
+  border-radius: 1rem;
+}
+
