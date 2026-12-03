@@ -8,62 +8,134 @@
       * {
         margin: 0px;
         padding: 0px;
-        box-sizing: 0px;
+        box-sizing: border-box;
       }
       ul {
         list-style: none;
       }
       a {
         text-decoration: none;
-        color: rgb(201, 164, 59);
+        color: black;
       }
 
       #site-header {
         display: flex;
         background-color: #333;
-        clear: #f1efef;
+        color: #fff;
         justify-content: space-between;
         position: relative;
         height: 40px;
         align-items: center;
       }
+
       .nav-menu {
         position: absolute;
-        top: 40px;
+        /* 요소가 마진이나 보더에의 해서 떨어져있는 경우화면이 깝빡하거나 
+        뒤로 이동하는 현상이 발생 하므로 
+        hover를 이용해서 이동 하는경우 두개의 요소를 연결 해줘야한다 */
+        top: 37px;
+        /* a 태그의 위드에 값을100px  */
         right: 0px;
         border: 1px solid #333;
-        transform: translate(100%);
-        transition:  0.5s;
+        transform: translateX(100px);
       }
-      .burger:hover + .nav-menu
-      .nav-menu {
-        transform: translate(0%);
+      /* 여러개의 선지를이용해서 스타일을적용
+      선택자,선택자.....{}
 
+       .burger:hover-버거에메뉴에 마우스가 올라간상태
+       hover-상태선택자
+
+       +인정형 선택자
+       .burger:hover .nav-menu:
+       (버거메튜에 마우스가 올라라ㅏ면 메비메뉴에 스타일을 지정하겠다)
+       */
+      .burger:hover .nav-menu,
+      .nav-menu:hover {
+        /* 메뉴가 이동돼어 화면에 나오는 역할 */
+        /* transform: 크기, 각도 ,위치, 늘리기 */
+        transform: translateX(0%);
       }
       .burger {
+        width: 100px;
         font-size: 1.5rem;
+        text-align: right;
       }
       a {
         display: inline-block;
-        width: 100px;
+        width: auto;
         height: 40px;
         line-height: 40px;
-        background-color: #333;
         color: #fff;
-        padding-left: 20px;
+        padding: 0 20px;
+        white-space: nowrap; /* 글자가 두 줄로 꺾이는 현상 방지 */
       }
+
       .submenu {
-        display: none;
+        /* 화면에서 요소를 숨길때 display .visiblity 속성을 이용해서 요소를 숨길경우
+        transfition 속성이 적용이 안됨
+         
+        /* display: none; */
+        max-height: 0px;
+        visibility: hidden;
+      }
+      .has-submenu:hover + .submenu,
+      .submenu:hover {
+        max-height: 300px;
+        visibility: visible;
       }
       .has-submenu::after {
-        content: "▼";
+        content: " ▼";
+      }
+      .nav-menu li {
+        width: 100%;
+      }
+
+      .submenu li {
+        padding-left: 20px;
+        background-color: #333;
+      }
+      /* 작은메튜 화면에서 페딩을 준경우 */
+      .nav-menu {
+        width: 130px;
+        background-color: #333;
+      }
+      /* 가상요소 선택자 */
+      .submenu a::before {
+        content: "→";
+      }
+      /* li 태그에 백그라운드를 깔았다면 a 태그에는 배경색 을 넣지 않아도 됨 */
+
+      .nav-menu > li:last-child {
+        border-radius: 20px;
+      }
+      .nav-menu > li:last-child > a {
+        background-color: red;
+        border-radius: 5px;
+      }
+      /* 최소값 이상인 경우 미디어태그의 스타일을 지정 */
+      @media screen and (min-width: 780px) {
+        .burger {
+          display: none;
+        }
+        .nav-menu {
+          transform: translateX(0%);
+          display: flex;
+          width: max-content;
+          top: 0px;
+          border: none;
+        }
+        a {
+          width: fit-content;
+          padding: 0px 10px;
+        }
       }
     </style>
   </head>
   <body>
-    <!--시멘틱 태그-태그이름만 봐도어떤역할을하지 알수 있도록 이름을 지어줌
-    header ner main footer-->
-
+    <!--
+    시멘틱 태그 - 태그이름만 봐도 어떤 역할을 하지 알수 있도록 이름을 지어줌
+      header nav main footer 
+    -->
     <header id="site-header">
       <div class="logo">🎬 무비 컬렉션</div>
       <nav>
@@ -72,8 +144,8 @@
         <ul class="nav-menu">
           <!-- open은 JS가 붙임. HTML에 미리 쓰지 않기! -->
           <li><a href="#">홈</a></li>
-          <li class="has-submenu">
-            <a href="#" class="has-submenu">장르</a>
+          <li>
+            <a href="ex_19반응형.html" class="has-submenu">장르</a>
             <ul class="submenu">
               <li><a href="#">액션</a></li>
               <li><a href="#">로맨스</a></li>
