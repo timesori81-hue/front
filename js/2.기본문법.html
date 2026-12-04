@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //화면에 요소가 만들어지기 전에 스크립트에서 접근 할 수 없다
+      //null 값이 변환 된다-화면에서 요소를 찾지 못함
+      console.log(document.querySelector("h1"));
+      /* console.log (document.querySelector('h1')).style; */
+    </script>
+    <h1
+      style="
+        color: rgb(207, 20, 20);
+        background-color: black;
+        text-align: center;
+      "
+    >
+      변수
+    </h1>
+    <button onclick="alert('환영합니다')"></button>
+    <script>
+      //변수 선언하는 방법
+      //키워드 변수면;
+      //변순 서넝너과 할당을 함께 하는 방법
+      //키워드 변수명 = 값
+
+      //키원드
+      //변수 선언 키원드:ver, let,
+      //  상수 선언 키워드:const
+      //상수: 값이 활당된 이후에 변경이 불가능하다
+      //currentYear = 2026; //선언 전에는 사용 불가
+
+      let currentYear;
+      currentYear = 2026;
+      let birthYear;
+      //변수를 선언하고 초기화 하지 않는경우,undefined값을 반환 한다
+      //큰솔창에서 코드에 실행결과 반갑이 없는경우 undefined값을 반환 한다
+      //(반환값없음=nundefined)
+      //같은이름으로 선언 할 수 있다
+      //let birthYear;
+
+      //const는 변수 선언과 동시에 값을 활강 해야 한다
+      const age = 20;
+      //값을 재 활당 할 수 없다
+      //Assignment to constant variable.
+      //error - age=123;
+      //오류가 발생하면 더이상 코드를 시행하지 않는다
+      console.log("age", age);
+
+      //변수의 초이스링
+      year = 123; //var 키워드를 이용 하면 선언 전에도 사용 할수 있다
+      //var: 중복 선언이 가능
+      var year;
+      var year;
+
+      //디버깅
+
+      //키워드를 붙이지 않고 변수를 선언 하는 경우 전역변수가된다
+      //하지말래
+      month = 10;
+
+      console.log(document.querySelector("h1"));
+      document.querySelector("h1").style.color = "red";
+      //()매개변수: 힘수를 실행하기위해서 필요한 값을외부에서 전달 한다
+      //:함수를 실행하기위해서 필요한 값을 외부에서 전달 한다
+      //문자열 형식으로 선택지를 전달
+      //대소문자를 가린다
+      let h1 = document.querySelector("h1");
+      h1.style.color = "#333";
+      h1.style.textAlign = "left";
+      h1.style.backgroundColor = "#ccc";
+
+      let a = 19;
+      //scpe: 변수의 유효범위
+      //let, const: 블록단위의 유효범위
+      //var: 함수 단위의 유효 범위
+
+      if (true) {
+        let a = 29;
+        console.log(a);
+      }
+    </script>
+    <h1>자료형</h1>
+    <p>숫자</p>
+    <p>문자</p>
+    <p>
+      쌍따움표 , 홈따움표 안에 작성 숫자여도 쌍따음표 안에 있으면 문자로 인식
+    </p>
+    <p>논리형 - boolean</p>
+    <p>
+      창(true),거짓(false)-두가지값을 가지고 있다 소문자로 작성한다<br />
+      제어문의 조건에 값으로 입력 할 수 있다
+    </p>
+    <p>typeof(변수명l값)-자료형을 반환하는 함수</p>
+
+    <h1>백틧 ` `</h1>
+    <p>
+      +연결 방식의 불편함과 줄바꿈 문제를 해결 변수 자리에${변수명}을 입력하여
+      출력 할수 있다
+    </p>
+    <script>
+      const rating = 9.2;
+      const title = "스텔라 오디세이";
+      console.log("⭐" + rating + "·" + title);
+      console.log(`⭐ ${rating} · ${title}`);
+      console.log(`평점 두배: ${rating * 2}`);
+
+      caches.log("안녕 \n" + "만나서 반가워");
+
+      console.log(`안녕 
+      만나서  반가워`);
+    </script>
+
+    <h1>형 변 환</h1>
+    <p>멍시적 형변환- 함수를 이용해서 직접 변환</p>
+    <p>묵시적 형변환- 자동 형 변환</p>
+  </body>
+</html>
