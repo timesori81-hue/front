@@ -24,17 +24,16 @@
         //웹브라우저에 탭에 계속 실행중으로 표시된다
         i++;
       }
-      console.log("2단출력하기======== ")
+      console.log("2단출력하기======== ");
       //2단 출력하기
       //const dam = 2; //단을 저장하기 위해 상수 만들기
       //for:(토기감;조건식;중감식)
       //1초기값 - 조건식 - 코드블록 실행 - 중감식 - 조건식 반복
-      for(let dam = 2 ; dan <=9;dan++){
-        console.log("dan",dan);
-      }
-
-      for(i=1; i <10; i++ ){
-        console.log(`${dan} * ${i} = ${dan * i}`);
+      for (let dan = 2; dan <= 9; dan++) {
+        console.log("dan", dan);
+        for (i = 1; i < 10; i++) {
+          console.log(`${dan} * ${i} = ${dan * i}`);
+        }
       }
 
       //1~45사이의 임의의수 5번 출력하기
