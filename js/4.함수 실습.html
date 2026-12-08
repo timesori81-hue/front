@@ -60,13 +60,13 @@
       console.log(average(8, 9)); // 8.5
 
       function run(callback) {
-        console.log("작업시작");
-        
+        console.log("작업 시작");
+        callback();
       }
       function sayDone() {
         console.log("완료");
       }
-      run(sayDone());
+      run(sayDone);
       //"작업시작" "완료"
     </script>
   </body>
