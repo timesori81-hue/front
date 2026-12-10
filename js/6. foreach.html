@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      // 1. 문자열(JSON)로 선언
+      let str = `[
+        { "id": 1, "title": "기생충", "year": 2019, "genre": "드라마" },
+        { "id": 2, "title": "괴물", "year": 2006, "genre": "SF" },
+        { "id": 3, "title": "살인의 추억", "year": 2003, "genre": "스릴러" }
+      ]`;
+
+      // 2. obj로 변환
+      let obj = JSON.parse(str);
+
+      // 3. 반복문을 이용해서 제목과 장르를 출력 (콘솔, body, table)
+      window.addEventListener("load", function () {
+        let tbody = document.querySelector("tbody");
+
+        obj.forEach(function (item) {
+          console.log(item.title, item.genre);
+
+          document.body.insertAdjacentHTML(
+            "afterbegin",
+            `${item.title} - ${item.genre}<br>`,
+          );
+
+          tbody.innerHTML += `
+            <tr>
+              <td>${item.title}</td>
+              <td>${item.genre}</td>
+            </tr>
+          `;
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <table border="1">
+      <tbody></tbody>
+    </table>
+  </body>
+</html>
